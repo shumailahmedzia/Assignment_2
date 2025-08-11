@@ -1,0 +1,57 @@
+/* Background */
+.bg{
+    background-color: #23396a;
+    border: solid lightyellow 5px;
+    margin: auto auto;
+
+
+}
+
+/* Image */
+.set{
+    display: block;
+    margin: 10px auto;
+    height: 250px;
+    width:  250px;
+}
+
+/* My name */
+.name{
+      
+      text-align: center;
+      color: lightyellow;
+}
+
+/* My email */
+.email{
+    text-align: center;
+    color: lightyellow;
+    cursor: copy;
+    margin: 0px 817px;
+}
+
+/* ABOUT SECTION */
+.abt{
+    color: orange;
+    padding-left: 100px;
+    text-shadow: 4px 2px black;
+    margin-bottom: 10px;
+
+}
+
+/* Content In About Section */
+.list{
+    color: lightyellow;
+    padding-left: 100px;
+    list-style: none;
+    font-size: 3ch;
+}
+
+/* List */
+.proff{
+    color: lightyellow;
+    padding-left: 100px;
+    margin-top: 5px;
+    padding-top: 5px;
+    text-shadow: 4px 2px black;
+}
